@@ -1,0 +1,36 @@
+{
+  "version": "1.24.2",
+  "protocol": 35,
+  "tests": 256,
+  "passed": 242,
+  "failed": 0,
+  "skipped_qt": 14,
+  "duration_seconds_combined": 54.368,
+  "new_tests": 13,
+  "resources_unchanged": 3227,
+  "full_regression_split": true,
+  "windows_exe_built": false,
+  "physical_network_tested": false,
+  "hard_ai_goal_verified": {
+    "golf": {
+      "maps": 3,
+      "holes": 3,
+      "opponent_idle": true
+    },
+    "miners": {
+      "maps": 3,
+      "score": 20,
+      "opponent_idle": true
+    }
+  },
+  "long_match_scenarios": {
+    "games": 22,
+    "seconds_per_match_max": 60,
+    "map_index": 2,
+    "difficulty": 2,
+    "slots": [
+      0,
+      3
+    ]
+  }
+}

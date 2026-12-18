@@ -1,0 +1,201 @@
+test_all_atlases (test_animation.AnimationTests.test_all_atlases) ... ok
+test_bad_values (test_animation.AnimationTests.test_bad_values) ... ok
+test_distinct_frames (test_animation.AnimationTests.test_distinct_frames) ... ok
+test_loop (test_animation.AnimationTests.test_loop) ... ok
+test_one_shot (test_animation.AnimationTests.test_one_shot) ... ok
+test_pause_speed (test_animation.AnimationTests.test_pause_speed) ... ok
+test_coop_and_tie (test_audio.AudioTests.test_coop_and_tie) ... ok
+test_countdown (test_audio.AudioTests.test_countdown) ... ok
+test_cues_mapping (test_audio.AudioTests.test_cues_mapping) ... ok
+test_event_dedup (test_audio.AudioTests.test_event_dedup) ... ok
+test_phase (test_audio.AudioTests.test_phase) ... ok
+test_qt_finishing_overlay (test_audio.AudioTests.test_qt_finishing_overlay) ... skipped 'PySide6 نصب نیست'
+test_settings_migration (test_audio.AudioTests.test_settings_migration) ... ok
+test_track_selection (test_audio.AudioTests.test_track_selection) ... ok
+test_wave_files (test_audio.AudioTests.test_wave_files) ... ok
+test_words (test_audio.AudioTests.test_words) ... ok
+test_boost (test_catmouse.CatMouseTests.test_boost) ... ok
+test_bot (test_catmouse.CatMouseTests.test_bot) ... ok
+test_capacity (test_catmouse.CatMouseTests.test_capacity) ... ok
+test_catch (test_catmouse.CatMouseTests.test_catch) ... ok
+test_cheese (test_catmouse.CatMouseTests.test_cheese) ... ok
+test_collision (test_catmouse.CatMouseTests.test_collision) ... ok
+test_hide (test_catmouse.CatMouseTests.test_hide) ... ok
+test_maps (test_catmouse.CatMouseTests.test_maps) ... ok
+test_packets (test_catmouse.CatMouseTests.test_packets) ... ok
+test_pounce (test_catmouse.CatMouseTests.test_pounce) ... ok
+test_random (test_catmouse.CatMouseTests.test_random) ... ok
+test_real_network (test_catmouse.CatMouseTests.test_real_network) ... ok
+test_resources (test_catmouse.CatMouseTests.test_resources) ... ok
+test_restart (test_catmouse.CatMouseTests.test_restart) ... ok
+test_timeout (test_catmouse.CatMouseTests.test_timeout) ... ok
+test_trap (test_catmouse.CatMouseTests.test_trap) ... ok
+test_tunnel (test_catmouse.CatMouseTests.test_tunnel) ... ok
+test_validation (test_catmouse.CatMouseTests.test_validation) ... ok
+test_render (test_catmouse.CatMouseUI.test_render) ... skipped 'PySide6 نصب نیست'
+test_assets (test_core.CoreTests.test_assets) ... ok
+test_default_settings (test_core.CoreTests.test_default_settings) ... ok
+test_missing (test_core.CoreTests.test_missing) ... ok
+test_navigation (test_core.CoreTests.test_navigation) ... ok
+test_registry (test_core.CoreTests.test_registry) ... ok
+test_settings_invalid (test_core.CoreTests.test_settings_invalid) ... تنظیمات نامعتبر؛ مقادیر پیش‌فرض فعال شد.
+ok
+test_settings_round_trip (test_core.CoreTests.test_settings_round_trip) ... ok
+test_traversal (test_core.CoreTests.test_traversal) ... ok
+test_bot (test_falling.FallingTests.test_bot) ... ok
+test_collapse (test_falling.FallingTests.test_collapse) ... ok
+test_ice (test_falling.FallingTests.test_ice) ... ok
+test_items (test_falling.FallingTests.test_items) ... ok
+test_jump (test_falling.FallingTests.test_jump) ... ok
+test_maps (test_falling.FallingTests.test_maps) ... ok
+test_moving (test_falling.FallingTests.test_moving) ... ok
+test_packets (test_falling.FallingTests.test_packets) ... ok
+test_push (test_falling.FallingTests.test_push) ... ok
+test_random (test_falling.FallingTests.test_random) ... ok
+test_real_network (test_falling.FallingTests.test_real_network) ... ok
+test_resources (test_falling.FallingTests.test_resources) ... ok
+test_restart (test_falling.FallingTests.test_restart) ... ok
+test_validation (test_falling.FallingTests.test_validation) ... ok
+test_render (test_falling.FallingUI.test_render) ... skipped 'PySide6 نصب نیست'
+test_canvas_render (test_game2d.ArenaUiTests.test_canvas_render) ... skipped 'PySide6 نصب نیست'
+test_order_and_phase (test_game2d.SessionTests.test_order_and_phase) ... ok
+test_replay_forgery_expiration (test_game2d.SessionTests.test_replay_forgery_expiration) ... ok
+test_socket_lobby_arena (test_game2d.SessionTests.test_socket_lobby_arena) ... ok
+test_bad_dt (test_game2d.WorldTests.test_bad_dt) ... ok
+test_camera (test_game2d.WorldTests.test_camera) ... ok
+test_diagonal_speed (test_game2d.WorldTests.test_diagonal_speed) ... ok
+test_effect_rate_and_bound (test_game2d.WorldTests.test_effect_rate_and_bound) ... ok
+test_fixed_steps (test_game2d.WorldTests.test_fixed_steps) ... ok
+test_keyboard (test_game2d.WorldTests.test_keyboard) ... ok
+test_pause_resume_finish_restart (test_game2d.WorldTests.test_pause_resume_finish_restart) ... ok
+test_player_collision (test_game2d.WorldTests.test_player_collision) ... ok
+test_score_once (test_game2d.WorldTests.test_score_once) ... ok
+test_snapshot_validation_and_packet_size (test_game2d.WorldTests.test_snapshot_validation_and_packet_size) ... ok
+test_timeout (test_game2d.WorldTests.test_timeout) ... ok
+test_wall_and_bounds (test_game2d.WorldTests.test_wall_and_bounds) ... ok
+test_art (test_lobby.LobbyTests.test_art) ... ok
+test_cannot_shrink_over_capacity (test_lobby.LobbyTests.test_cannot_shrink_over_capacity) ... ok
+test_forged_start_ignored (test_lobby.LobbyTests.test_forged_start_ignored) ... ok
+test_four_players_and_simultaneous_ready (test_lobby.LobbyTests.test_four_players_and_simultaneous_ready) ... ok
+test_game_change_and_stale_ready (test_lobby.LobbyTests.test_game_change_and_stale_ready) ... ok
+test_host_exit (test_lobby.LobbyTests.test_host_exit) ... ok
+test_invalid_state (test_lobby.LobbyTests.test_invalid_state) ... ok
+test_late_join_and_discovery (test_lobby.LobbyTests.test_late_join_and_discovery) ... ok
+test_leave_cancels_countdown (test_lobby.LobbyTests.test_leave_cancels_countdown) ... ok
+test_no_start_alone (test_lobby.LobbyTests.test_no_start_alone) ... ok
+test_ready_toggle (test_lobby.LobbyTests.test_ready_toggle) ... ok
+test_slot_reassignment (test_lobby.LobbyTests.test_slot_reassignment) ... ok
+test_two_player_capacity (test_lobby.LobbyTests.test_two_player_capacity) ... ok
+test_bot (test_maze.MazeTests.test_bot) ... ok
+test_capacity (test_maze.MazeTests.test_capacity) ... ok
+test_chain_and_wall (test_maze.MazeTests.test_chain_and_wall) ... ok
+test_hidden_and_upgrades (test_maze.MazeTests.test_hidden_and_upgrades) ... ok
+test_maps (test_maze.MazeTests.test_maps) ... ok
+test_packets (test_maze.MazeTests.test_packets) ... ok
+test_pause_restart (test_maze.MazeTests.test_pause_restart) ... ok
+test_plant_and_fuse (test_maze.MazeTests.test_plant_and_fuse) ... ok
+test_random_states (test_maze.MazeTests.test_random_states) ... ok
+test_real_network (test_maze.MazeTests.test_real_network) ... ok
+test_shrink (test_maze.MazeTests.test_shrink) ... ok
+test_validation (test_maze.MazeTests.test_validation) ... ok
+test_walk_and_solid (test_maze.MazeTests.test_walk_and_solid) ... ok
+test_render (test_maze.MazeUI.test_render) ... skipped 'PySide6 نصب نیست'
+test_category (test_menu.MenuTests.test_category) ... ok
+test_columns (test_menu.MenuTests.test_columns) ... ok
+test_digits (test_menu.MenuTests.test_digits) ... ok
+test_motion_setting (test_menu.MenuTests.test_motion_setting) ... ok
+test_search (test_menu.MenuTests.test_search) ... ok
+test_directed_broadcast (test_network.BroadcastTests.test_directed_broadcast) ... ok
+test_fragmentation (test_network.ProtocolTests.test_fragmentation) ... ok
+test_interfaces (test_network.ProtocolTests.test_interfaces) ... ok
+test_invalid_messages (test_network.ProtocolTests.test_invalid_messages) ... ok
+test_ipv4_and_payload_bounds (test_network.ProtocolTests.test_ipv4_and_payload_bounds) ... ok
+test_bad_handshake_and_idle (test_network.SocketTests.test_bad_handshake_and_idle) ... ok
+test_bidirectional_payload (test_network.SocketTests.test_bidirectional_payload) ... ok
+test_busy_port (test_network.SocketTests.test_busy_port) ... ok
+test_capacity (test_network.SocketTests.test_capacity) ... ok
+test_discovery_cancel (test_network.SocketTests.test_discovery_cancel) ... ok
+test_discovery_deduplicates (test_network.SocketTests.test_discovery_deduplicates) ... ok
+test_host_disconnect (test_network.SocketTests.test_host_disconnect) ... ok
+test_reconnect_after_host_restart (test_network.SocketTests.test_reconnect_after_host_restart) ... ok
+test_tcp_udp_latency (test_network.SocketTests.test_tcp_udp_latency) ... ok
+test_udp_reject_invalid_token (test_network.SocketTests.test_udp_reject_invalid_token) ... ok
+test_bot_levels (test_pong.PongTests.test_bot_levels) ... ok
+test_capacity (test_pong.PongTests.test_capacity) ... ok
+test_classic_no_turbo (test_pong.PongTests.test_classic_no_turbo) ... ok
+test_high_speed_collision (test_pong.PongTests.test_high_speed_collision) ... ok
+test_modes (test_pong.PongTests.test_modes) ... ok
+test_obstacle (test_pong.PongTests.test_obstacle) ... ok
+test_packets (test_pong.PongTests.test_packets) ... ok
+test_paddle_limits (test_pong.PongTests.test_paddle_limits) ... ok
+test_random (test_pong.PongTests.test_random) ... ok
+test_real_network (test_pong.PongTests.test_real_network) ... ok
+test_resources (test_pong.PongTests.test_resources) ... ok
+test_score (test_pong.PongTests.test_score) ... ok
+test_serve (test_pong.PongTests.test_serve) ... ok
+test_speed_gain (test_pong.PongTests.test_speed_gain) ... ok
+test_spin (test_pong.PongTests.test_spin) ... ok
+test_timeout_pause (test_pong.PongTests.test_timeout_pause) ... ok
+test_turbo (test_pong.PongTests.test_turbo) ... ok
+test_validation (test_pong.PongTests.test_validation) ... ok
+test_wall (test_pong.PongTests.test_wall) ... ok
+test_win_and_deuce (test_pong.PongTests.test_win_and_deuce) ... ok
+test_render (test_pong.PongUI.test_render) ... skipped 'PySide6 نصب نیست'
+test_audio (test_qa.QATests.test_audio) ... ok
+test_bad_encode (test_qa.QATests.test_bad_encode) ... ok
+test_delayed_lossy_link (test_qa.QATests.test_delayed_lossy_link) ... ok
+test_dictionary (test_qa.QATests.test_dictionary) ... ok
+test_old_packet_rejected_before_validation (test_qa.QATests.test_old_packet_rejected_before_validation) ... ok
+test_repeated_guest_reconnect (test_qa.QATests.test_repeated_guest_reconnect) ... ok
+test_simulation_maps (test_qa.QATests.test_simulation_maps) ... ok
+test_snapshot_fallback_throttle (test_qa.QATests.test_snapshot_fallback_throttle) ... ok
+test_word_backpressure_order (test_qa.QATests.test_word_backpressure_order) ... ok
+test_resolution_and_inactive_timers (test_qa.QAUI.test_resolution_and_inactive_timers) ... skipped 'PySide6 نصب نیست'
+test_destructible_and_stone (test_tanks.TankTests.test_destructible_and_stone) ... ok
+test_finish_and_new_map (test_tanks.TankTests.test_finish_and_new_map) ... ok
+test_fuzz_valid_state (test_tanks.TankTests.test_fuzz_valid_state) ... ok
+test_large_packet_fallback (test_tanks.TankTests.test_large_packet_fallback) ... ok
+test_maps_and_assets (test_tanks.TankTests.test_maps_and_assets) ... ok
+test_network_combat_and_map_change (test_tanks.TankTests.test_network_combat_and_map_change) ... ok
+test_pickups (test_tanks.TankTests.test_pickups) ... ok
+test_practice_bot (test_tanks.TankTests.test_practice_bot) ... ok
+test_separate_aim_and_movement (test_tanks.TankTests.test_separate_aim_and_movement) ... ok
+test_shield_and_respawn (test_tanks.TankTests.test_shield_and_respawn) ... ok
+test_shoot_and_damage (test_tanks.TankTests.test_shoot_and_damage) ... ok
+test_timeout_and_pause (test_tanks.TankTests.test_timeout_and_pause) ... ok
+test_validation (test_tanks.TankTests.test_validation) ... ok
+test_render (test_tanks.TankUI.test_render) ... skipped 'PySide6 نصب نیست'
+test_lobby_panel (test_ui.UiTests.test_lobby_panel) ... skipped 'PySide6 نصب نیست'
+test_window_and_pages (test_ui.UiTests.test_window_and_pages) ... skipped 'PySide6 نصب نیست'
+test_all_levels_packets (test_words.WordsTests.test_all_levels_packets) ... ok
+test_bonus (test_words.WordsTests.test_bonus) ... ok
+test_capacity (test_words.WordsTests.test_capacity) ... ok
+test_competitive (test_words.WordsTests.test_competitive) ... ok
+test_cooperative (test_words.WordsTests.test_cooperative) ... ok
+test_dictionary (test_words.WordsTests.test_dictionary) ... ok
+test_hint (test_words.WordsTests.test_hint) ... ok
+test_invalid (test_words.WordsTests.test_invalid) ... ok
+test_levels (test_words.WordsTests.test_levels) ... ok
+test_pause_restart (test_words.WordsTests.test_pause_restart) ... ok
+test_real_network (test_words.WordsTests.test_real_network) ... ok
+test_replay (test_words.WordsTests.test_replay) ... ok
+test_resources (test_words.WordsTests.test_resources) ... ok
+test_session (test_words.WordsTests.test_session) ... ok
+test_snapshot_validation (test_words.WordsTests.test_snapshot_validation) ... ok
+test_submit (test_words.WordsTests.test_submit) ... ok
+test_timeout (test_words.WordsTests.test_timeout) ... ok
+test_render_and_drag (test_words.WordsUI.test_render_and_drag) ... skipped 'PySide6 نصب نیست'
+
+----------------------------------------------------------------------
+Ran 186 tests in 27.481s
+
+OK (skipped=11)
+
+--- ابزار عیب‌یابی ---
+گزارش عیب‌یابی مجموعه بازی‌های بهزاد
+منابع گمشده: 0 | خطاهای صوتی: 0 | خطاهای ساختاری واژه‌ها: 0
+رابط گرافیکی: PySide6 نصب نیست
+کشف اتاق داخلی: موفق | تأخیر TCP / UDP: 0.2 0.3 میلی‌ثانیه
+نتیجه در docs/QA_RESULTS.json ذخیره شد. آزمون داخلی جایگزین آزمون دو رایانه نیست.
+
+حفظ بایت‌به‌بایت منابع: 873 فایل، صفر تغییر.

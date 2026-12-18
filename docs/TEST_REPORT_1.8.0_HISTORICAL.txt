@@ -1,0 +1,52 @@
+test_festival.py
+.s...
+----------------------------------------------------------------------
+Ran 5 tests in 5.284s
+
+OK (skipped=1)
+
+test_qa.py
+.........s
+----------------------------------------------------------------------
+Ran 10 tests in 2.975s
+
+OK (skipped=1)
+
+test_core.py
+.....تنظیمات نامعتبر؛ مقادیر پیش‌فرض فعال شد.
+...
+----------------------------------------------------------------------
+Ran 8 tests in 0.035s
+
+OK
+
+test_menu.py
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.003s
+
+OK
+
+test_audio.py
+.....s....
+----------------------------------------------------------------------
+Ran 10 tests in 0.636s
+
+OK (skipped=1)
+
+test_animation.py
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.099s
+
+OK
+
+test_release.py
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.082s
+
+OK
+
+Full suite: timed out; no complete result. Individual runs observed successful for air, animation, audio, catmouse, core, falling, festival, game2d, lobby, maze, menu; no full regression claim.
+Focused suites: 49 tests, 46 passed, 3 skipped.

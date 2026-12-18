@@ -1,0 +1,485 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "qt_available": false,
+  "missing_assets": [],
+  "audio": {
+    "files": 51,
+    "errors": []
+  },
+  "dictionary": {
+    "words": 716,
+    "levels": 35,
+    "duplicates": 0,
+    "errors": [],
+    "targets": 189
+  },
+  "interfaces": [
+    {
+      "name": "eth0",
+      "loopback": false
+    },
+    {
+      "name": "lo",
+      "loopback": true
+    }
+  ],
+  "loopback": {
+    "discovery": true,
+    "tcp_ms": 0.2,
+    "udp_ms": 0.3,
+    "connected": true
+  },
+  "simulation": [
+    {
+      "game": "tanks",
+      "map": 0,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 136.0,
+      "invalid": 0,
+      "rounds_finished": 1,
+      "tcp_bytes_per_sec": 1297.9,
+      "udp_bytes_per_sec": 12167.0,
+      "tcp_packets": 61,
+      "udp_packets": 524
+    },
+    {
+      "game": "tanks",
+      "map": 1,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 156.7,
+      "invalid": 0,
+      "rounds_finished": 0,
+      "tcp_bytes_per_sec": 1263.0,
+      "udp_bytes_per_sec": 12238.3,
+      "tcp_packets": 59,
+      "udp_packets": 524
+    },
+    {
+      "game": "tanks",
+      "map": 2,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 153.8,
+      "invalid": 0,
+      "rounds_finished": 1,
+      "tcp_bytes_per_sec": 1284.3,
+      "udp_bytes_per_sec": 12058.2,
+      "tcp_packets": 61,
+      "udp_packets": 524
+    },
+    {
+      "game": "maze",
+      "map": 0,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 88.8,
+      "invalid": 0,
+      "rounds_finished": 3,
+      "tcp_bytes_per_sec": 1770.8,
+      "udp_bytes_per_sec": 15477.1,
+      "tcp_packets": 64,
+      "udp_packets": 524
+    },
+    {
+      "game": "maze",
+      "map": 1,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 70.2,
+      "invalid": 0,
+      "rounds_finished": 3,
+      "tcp_bytes_per_sec": 1767.6,
+      "udp_bytes_per_sec": 15521.0,
+      "tcp_packets": 64,
+      "udp_packets": 524
+    },
+    {
+      "game": "maze",
+      "map": 2,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 71.1,
+      "invalid": 0,
+      "rounds_finished": 3,
+      "tcp_bytes_per_sec": 1741.4,
+      "udp_bytes_per_sec": 15567.7,
+      "tcp_packets": 63,
+      "udp_packets": 524
+    },
+    {
+      "game": "falling",
+      "map": 0,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 75.7,
+      "invalid": 0,
+      "rounds_finished": 0,
+      "tcp_bytes_per_sec": 1620.6,
+      "udp_bytes_per_sec": 15424.8,
+      "tcp_packets": 59,
+      "udp_packets": 524
+    },
+    {
+      "game": "falling",
+      "map": 1,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 77.4,
+      "invalid": 0,
+      "rounds_finished": 0,
+      "tcp_bytes_per_sec": 1630.9,
+      "udp_bytes_per_sec": 15508.1,
+      "tcp_packets": 59,
+      "udp_packets": 524
+    },
+    {
+      "game": "falling",
+      "map": 2,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 79.8,
+      "invalid": 0,
+      "rounds_finished": 0,
+      "tcp_bytes_per_sec": 1675.1,
+      "udp_bytes_per_sec": 15888.4,
+      "tcp_packets": 59,
+      "udp_packets": 524
+    },
+    {
+      "game": "catmouse",
+      "map": 0,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 172.4,
+      "invalid": 0,
+      "rounds_finished": 2,
+      "tcp_bytes_per_sec": 1131.2,
+      "udp_bytes_per_sec": 10518.9,
+      "tcp_packets": 62,
+      "udp_packets": 524
+    },
+    {
+      "game": "catmouse",
+      "map": 1,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 161.3,
+      "invalid": 0,
+      "rounds_finished": 2,
+      "tcp_bytes_per_sec": 1131.8,
+      "udp_bytes_per_sec": 10606.7,
+      "tcp_packets": 62,
+      "udp_packets": 524
+    },
+    {
+      "game": "catmouse",
+      "map": 2,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 140.7,
+      "invalid": 0,
+      "rounds_finished": 2,
+      "tcp_bytes_per_sec": 1073.5,
+      "udp_bytes_per_sec": 9859.7,
+      "tcp_packets": 63,
+      "udp_packets": 524
+    },
+    {
+      "game": "pong",
+      "map": 0,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 42.1,
+      "invalid": 0,
+      "rounds_finished": 0,
+      "tcp_bytes_per_sec": 1161.2,
+      "udp_bytes_per_sec": 11331.3,
+      "tcp_packets": 59,
+      "udp_packets": 524
+    },
+    {
+      "game": "pong",
+      "map": 1,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 82.1,
+      "invalid": 0,
+      "rounds_finished": 0,
+      "tcp_bytes_per_sec": 1156.2,
+      "udp_bytes_per_sec": 11294.2,
+      "tcp_packets": 59,
+      "udp_packets": 524
+    },
+    {
+      "game": "pong",
+      "map": 2,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 42.8,
+      "invalid": 0,
+      "rounds_finished": 0,
+      "tcp_bytes_per_sec": 1153.2,
+      "udp_bytes_per_sec": 11250.8,
+      "tcp_packets": 59,
+      "udp_packets": 524
+    },
+    {
+      "game": "words",
+      "map": 0,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 4.7,
+      "invalid": 0,
+      "rounds_finished": 4,
+      "tcp_bytes_per_sec": 1640.1,
+      "udp_bytes_per_sec": 0.0,
+      "tcp_packets": 124,
+      "udp_packets": 0
+    },
+    {
+      "game": "words",
+      "map": 1,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 5.2,
+      "invalid": 0,
+      "rounds_finished": 3,
+      "tcp_bytes_per_sec": 1637.8,
+      "udp_bytes_per_sec": 0.0,
+      "tcp_packets": 123,
+      "udp_packets": 0
+    },
+    {
+      "game": "words",
+      "map": 2,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 4.5,
+      "invalid": 0,
+      "rounds_finished": 3,
+      "tcp_bytes_per_sec": 1641.7,
+      "udp_bytes_per_sec": 0.0,
+      "tcp_packets": 123,
+      "udp_packets": 0
+    },
+    {
+      "game": "air",
+      "map": 0,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 43.2,
+      "invalid": 0,
+      "rounds_finished": 0,
+      "tcp_bytes_per_sec": 1110.9,
+      "udp_bytes_per_sec": 10865.7,
+      "tcp_packets": 59,
+      "udp_packets": 524
+    },
+    {
+      "game": "air",
+      "map": 1,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 42.6,
+      "invalid": 0,
+      "rounds_finished": 0,
+      "tcp_bytes_per_sec": 1110.2,
+      "udp_bytes_per_sec": 10901.9,
+      "tcp_packets": 59,
+      "udp_packets": 524
+    },
+    {
+      "game": "air",
+      "map": 2,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 42.2,
+      "invalid": 0,
+      "rounds_finished": 0,
+      "tcp_bytes_per_sec": 1102.8,
+      "udp_bytes_per_sec": 10819.8,
+      "tcp_packets": 59,
+      "udp_packets": 524
+    },
+    {
+      "game": "race",
+      "map": 0,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 38.9,
+      "invalid": 0,
+      "rounds_finished": 1,
+      "tcp_bytes_per_sec": 988.9,
+      "udp_bytes_per_sec": 9612.6,
+      "tcp_packets": 60,
+      "udp_packets": 524
+    },
+    {
+      "game": "race",
+      "map": 1,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 41.8,
+      "invalid": 0,
+      "rounds_finished": 1,
+      "tcp_bytes_per_sec": 998.0,
+      "udp_bytes_per_sec": 9747.5,
+      "tcp_packets": 60,
+      "udp_packets": 524
+    },
+    {
+      "game": "race",
+      "map": 2,
+      "seconds": 30,
+      "steps": 1800,
+      "elapsed_ms": 41.3,
+      "invalid": 0,
+      "rounds_finished": 1,
+      "tcp_bytes_per_sec": 1021.2,
+      "udp_bytes_per_sec": 9897.3,
+      "tcp_packets": 60,
+      "udp_packets": 524
+    }
+  ],
+  "impairment": [
+    {
+      "game": "tanks",
+      "udp_sent": 466,
+      "udp_dropped": 114,
+      "snapshots_accepted": 197,
+      "max_state_gap_ms": 166.7,
+      "final_sync": true
+    },
+    {
+      "game": "maze",
+      "udp_sent": 466,
+      "udp_dropped": 114,
+      "snapshots_accepted": 197,
+      "max_state_gap_ms": 166.7,
+      "final_sync": true
+    },
+    {
+      "game": "falling",
+      "udp_sent": 466,
+      "udp_dropped": 114,
+      "snapshots_accepted": 197,
+      "max_state_gap_ms": 166.7,
+      "final_sync": true
+    },
+    {
+      "game": "catmouse",
+      "udp_sent": 466,
+      "udp_dropped": 114,
+      "snapshots_accepted": 197,
+      "max_state_gap_ms": 166.7,
+      "final_sync": true
+    },
+    {
+      "game": "pong",
+      "udp_sent": 466,
+      "udp_dropped": 114,
+      "snapshots_accepted": 197,
+      "max_state_gap_ms": 166.7,
+      "final_sync": true
+    },
+    {
+      "game": "words",
+      "udp_sent": 0,
+      "udp_dropped": 0,
+      "snapshots_accepted": 48,
+      "max_state_gap_ms": 283.3,
+      "final_sync": true
+    },
+    {
+      "game": "air",
+      "udp_sent": 466,
+      "udp_dropped": 114,
+      "snapshots_accepted": 197,
+      "max_state_gap_ms": 166.7,
+      "final_sync": true
+    },
+    {
+      "game": "race",
+      "udp_sent": 466,
+      "udp_dropped": 114,
+      "snapshots_accepted": 197,
+      "max_state_gap_ms": 166.7,
+      "final_sync": true
+    }
+  ],
+  "udp_blocked": [
+    {
+      "game": "tanks",
+      "udp_sent": 466,
+      "udp_dropped": 466,
+      "snapshots_accepted": 24,
+      "max_state_gap_ms": 533.3,
+      "final_sync": true
+    },
+    {
+      "game": "maze",
+      "udp_sent": 466,
+      "udp_dropped": 466,
+      "snapshots_accepted": 24,
+      "max_state_gap_ms": 533.3,
+      "final_sync": true
+    },
+    {
+      "game": "falling",
+      "udp_sent": 466,
+      "udp_dropped": 466,
+      "snapshots_accepted": 24,
+      "max_state_gap_ms": 533.3,
+      "final_sync": true
+    },
+    {
+      "game": "catmouse",
+      "udp_sent": 466,
+      "udp_dropped": 466,
+      "snapshots_accepted": 24,
+      "max_state_gap_ms": 533.3,
+      "final_sync": true
+    },
+    {
+      "game": "pong",
+      "udp_sent": 466,
+      "udp_dropped": 466,
+      "snapshots_accepted": 24,
+      "max_state_gap_ms": 533.3,
+      "final_sync": true
+    },
+    {
+      "game": "words",
+      "udp_sent": 0,
+      "udp_dropped": 0,
+      "snapshots_accepted": 48,
+      "max_state_gap_ms": 283.3,
+      "final_sync": true
+    },
+    {
+      "game": "air",
+      "udp_sent": 466,
+      "udp_dropped": 466,
+      "snapshots_accepted": 24,
+      "max_state_gap_ms": 533.3,
+      "final_sync": true
+    },
+    {
+      "game": "race",
+      "udp_sent": 466,
+      "udp_dropped": 466,
+      "snapshots_accepted": 24,
+      "max_state_gap_ms": 533.3,
+      "final_sync": true
+    }
+  ],
+  "process": {
+    "rss_before_mib": 95.99,
+    "rss_after_mib": 97.15,
+    "cpu_seconds": 2.083,
+    "wall_seconds": 2.785
+  }
+}

@@ -1,0 +1,1 @@
+Version 1.24.2: source only; Windows EXE and installer not built.

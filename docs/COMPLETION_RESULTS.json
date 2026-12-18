@@ -1,0 +1,54 @@
+{
+  "version": "1.24.1",
+  "network_protocol": 34,
+  "games": 30,
+  "maps": 90,
+  "previous_assets_unchanged": 3211,
+  "assets": 3227,
+  "new_assets": [
+    "audio/basket_throw.wav",
+    "audio/blocks_clear.wav",
+    "audio/dinos_egg.wav",
+    "audio/fishing_catch.wav",
+    "audio/galaxy_pulse.wav",
+    "audio/golf_putt.wav",
+    "audio/jetski_boost.wav",
+    "audio/jewels_chain.wav",
+    "audio/miners_pick.wav",
+    "audio/monsters_strike.wav",
+    "audio/moto_jump.wav",
+    "audio/naval_cannon.wav",
+    "audio/rescue_water.wav",
+    "audio/robots_laser.wav",
+    "audio/soccer_kick.wav",
+    "audio/wizards_spell.wav"
+  ],
+  "tracks": 92,
+  "sound_effects": 41,
+  "game_specific_effects": 16,
+  "dictionary": {
+    "words": 716,
+    "levels": 35,
+    "duplicates": 0,
+    "errors": [],
+    "targets": 189
+  },
+  "audio": {
+    "files": 133,
+    "errors": []
+  },
+  "missing_assets": [],
+  "qt_verified": false,
+  "windows_exe_built": false,
+  "tests": {
+    "total": 243,
+    "passed": 229,
+    "failed": 0,
+    "skipped": 14,
+    "group_seconds": [
+      29.623,
+      25.874
+    ],
+    "grouped": true
+  }
+}
